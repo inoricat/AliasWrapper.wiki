@@ -1,3 +1,9 @@
+# What is this project?
+TODO: description (Iván)
+
+# Intended userbase and scope
+TODO: description (Iván)
+
 # Commands of the UNIX shell
 
 | Type | | | | | | Commands | | | | | | | | | | | | | |  | | | |
@@ -11,5 +17,3 @@
 | Documentation | man |
 | Software_development | ar | ctags | lex | make | nm | strip | yacc |
 | Miscellaneous | bc | cal | expr | lp | od | sleep | true | false |
-
-_(Updated as of 01/09/2020)_
