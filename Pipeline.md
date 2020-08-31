@@ -11,6 +11,9 @@ From [https://en.wikipedia.org/wiki/Pipeline_(Unix)](https://en.wikipedia.org/wi
 > `ls -l | grep key | less`
 
 # Implementation
+## TODO
+* Error checking
+
 ## Context
 This is the order that cmd makes the calls during the `cmdloop()`:
 1. `preloop()`
