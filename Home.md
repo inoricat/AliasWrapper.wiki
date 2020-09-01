@@ -12,7 +12,7 @@ TODO: description (Iván)
 | Processes | at | bg | crontab | fg | kill | nice | ps | time |
 | User_environment | env | exit | log | name | mesg | talk | tput | uname | who | write |
 | Text_processing	awk | basename | comm | csplit | cut | diff | dirname | ed | ex | fold | head | iconv | join | m4 | more | nl | paste | patch | printf | sed | sort | strings | tail | tr | uniq | vi | wc | xargs |
-| Shell_builtins | alias | [cd](https://github.com/inoricat/AliasWrapper/wiki/cd) | [echo](https://github.com/inoricat/AliasWrapper/wiki/) | test | unset | wait |
+| Shell_builtins | alias | [cd](https://github.com/inoricat/AliasWrapper/wiki/cd) | [echo](https://github.com/inoricat/AliasWrapper/wiki/echo) | test | unset | wait |
 | Searching | find | grep |
 | Documentation | man |
 | Software_development | ar | ctags | lex | make | nm | strip | yacc |
