@@ -28,6 +28,7 @@
     <details>
       <summary>User-environment commands</summary>
       <ul>
+         <li><a href="https://github.com/inoricat/AliasWrapper/wiki/history"><code>history</code></a></li>
          <li><a href="https://github.com/inoricat/AliasWrapper/wiki/exit"><code>exit</code></a></li>
       </ul>
     </details>
