@@ -60,5 +60,3 @@ Whatever is left in the `self.output` variable (the output buffer), is printed i
 <pre><code>if hasattr(self, 'output') and self.output:
     self.stdout.write(self.output)
     self.output = None</code></pre>
-
-_(Updated as of 01/09/2020)_
